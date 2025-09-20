@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tropa De Elite</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div style="display: flex; justify-content: flex-end;">
+    <button id="toggle-theme">🌙 Modo Escuro</button>
+    <script src="script.js"></script>
+</div>
+
+ <h1>Tropa de Elite</h1>
+<nav>
+    <ul>
+        <li><a href="#trailer">Trailer</a></li>
+        <li><a href="#sinopse">Sinopse</a></li>
+        <li><a href="#premios">Prêmios</a></li>
+        <li><a href="#ficha">Ficha técnica</a></li>
+        <li><a href="#bastidores">Bastidores</a></li>
+        <li><a href="#avaliacao">Avaliação</a></li>
+    </ul>
+</nav>
+    <!--trailer do filme-->
+    <section aria-labelledby="trailer" id="trailer">
+        <h2>Trailer</h2>
+    <video width="640" height="360" controls>
+        <source src="C:\Users\gusta\OneDrive\Documentos\trabalho\trailer\Tropa de Elite - Trailer - newmoviebrasil (720p, h264).mp4"type="video/mp4">
+         <track src="legendas-ptbr.vtt" kind="subtitles" srclang="pt" label="Português">
+    </video>
+     <p><progress value="92" max="100">60%</progress>  baixando link</p>
+    </section>
+    <!--sinopse do filme-->
+    <section aria-labelledby="sinopse" id="sinopse">
+        <h2>Sinopse</h2>
+        <div id="sinopse-content">
+                <figure>
+            <img src="https://midias-publicas.enciclopedia.itaucultural.org.br/oyo0nr4lmuuunsprrfb26uu2c7fj" alt="Capa do filme Tropa de Elite"> 
+                    <figcaption>Capa do filme Tropa de Elite</figcaption>
+                </figure>
+                <details>
+                    <summary>Leia a sinopse completa</summary>
+                    <p>Em 1997, o Capitão Nascimento (Wagner Moura) é designado para chefiar o BOPE (Batalhão de Operações Policiais Especiais), uma unidade de elite da Polícia Militar do Rio de Janeiro. Encarregado de apaziguar o Morro do Turano, ele precisa cumprir sua missão enquanto busca um substituto capaz de assumir seu lugar. Em meio a um intenso tiroteio, Nascimento e sua equipe resgatam Neto e Matias, dois aspirantes a oficiais da PM que, ansiosos para entrar em ação, se candidatam ao curso de formação do BOPE. O filme retrata a dura realidade das favelas cariocas, a violência urbana e o tráfico de drogas, além da corrupção dentro da polícia e dos dilemas morais enfrentados pelos policiais. Com cenas de ação eletrizantes e um roteiro envolvente, Tropa de Elite oferece uma visão crítica e impactante sobre a segurança pública no Brasil.</p>
+                </details>
+        </div>
+    </section>  
+    <!--premios do filme-->
+    <div id="premios-ficha">
+            <section aria-labelledby="premios" id="premios">
+                <h2>Prêmios</h2>
+                <ul>
+                    <li><mark>Urso de Ouro no Festival de Berlim (2008)</mark></li>
+                    <li><mark>Grande Prêmio do Cinema Brasileiro de Melhor Filme(2008)</mark></li>
+                    <li><mark> Prêmio do Cinema Brasileiro de Melhor Diretor para José Padilha (2008)</mark></li>
+                    <li><mark>Grande Prêmio do Cinema Brasileiro de Melhor Ator para Wagner Moura (2008)</mark></li>
+                    <li><mark>Grande Prêmio do Cinema Brasileiro de Melhor Roteiro Original para Bráulio Mantovani (2008)</mark></li>
+                    <li><mark>Prêmio APCA de Melhor Filme (2007)</mark></li>
+                    <li><mark>Prêmio APCA de Melhor Diretor para José Padilha (2007)</mark></li>
+                    <li><mark>Prêmio APCA de Melhor Ator para Wagner Moura (2007)</mark></li>
+                </ul>
+            </section>
+
+        <!--ficha tecnica do filme-->
+        <section aria-labelledby="ficha" id="ficha">
+         <h2>Ficha técnica</h2>
+            <div class="row actions">
+                <button id="openFicha">Abrir Ficha Técnica</button>
+            </div>
+                    <dialog id="dlgFicha" class="dlg">
+                            <p><strong>Direção:</strong> José Padilha</p>
+                            <p><strong>Roteiro:</strong> Bráulio Mantovani</p>
+                            <p><strong>Elenco:</strong> Wagner Moura, André Ramiro, Caio Junqueira, Milhem Cortaz, Fernanda Machado</p>
+                            <p><strong>Gênero:</strong> Ação, Drama, Policial</p>
+                            <p><strong>Duração:</strong> <time datetime="PT1H55M">1h55min</time></p>
+                            <p><strong>Ano de lançamento:</strong> <time datetime="2007-10-05">5 de outubro de 2007</time></p>
+                            <p><strong>País de origem:</strong> Brasil</p>
+                            <button id="closeFicha">Fechar</button>
+                    </dialog>
+                
+                
+                             <script>
+                                const dlg = document.getElementById("dlgFicha");
+                                document.getElementById("openFicha").addEventListener("click", () => dlg.showModal());
+                                document.getElementById("closeFicha").addEventListener("click", () => dlg.close());
+                             </script>
+</section>
+    </div>
+    <!--bastidores do filme-->
+        <section aria-labelledby="bastidores" id="bastidores">
+            <h2>Bastidores</h2>
+            <p>O filme "Tropa de Elite" foi dirigido por José Padilha e lançado em 2007. A produção enfrentou diversos desafios, incluindo a obtenção de financiamento e a filmagem em áreas perigosas do Rio de Janeiro. O elenco principal, liderado por Wagner Moura, passou por um rigoroso treinamento para interpretar os policiais do BOPE de forma autêntica. A equipe de produção trabalhou em estreita colaboração com membros reais do BOPE para garantir a precisão dos procedimentos e táticas policiais retratados no filme. A trilha sonora, composta por Antônio Pinto, também desempenhou um papel crucial na criação da atmosfera intensa e dramática do filme.</p>
+        </section>
+    <!--avaliacao do filme-->
+    <section aria-labelledby="avaliacao" id="avaliacao">
+            <h2>Avaliação</h2>
+         <p><meter min="0" max="10" value="8.7">8.7 de 10</meter>Nota média baseada em 729 avaliações:</p>
+    </section>
+    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0KuDeGUXh5QQ7gSiB6KGPh?utm_source=generator" width="25%" height="100" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</body>
+</html>

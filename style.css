@@ -1,0 +1,91 @@
+/*modo escuro*/
+body.dark {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark nav a {
+    color: inherit;
+}
+
+body.dark #toggle-theme {
+    background: #444; 
+    color: #fff;
+}
+/*css geral da pagina*/
+h1{
+    text-align: center;
+
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 20px 0;
+}
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold; 
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+#sinopse {
+    margin-top: 20px; 
+}
+
+#sinopse h2 {
+    margin-bottom: 15px;
+}
+
+#sinopse-content {
+    display: flex;     
+    gap: 20px;            
+    align-items: flex-start; 
+}
+
+#sinopse figure {
+    flex: 1;           
+    margin: 0;
+}
+
+#sinopse img {
+    max-width: 100%;      
+    height: auto;
+    display: block;
+}
+
+#sinopse details {
+    flex: 2;              
+}
+#premios-ficha {
+    display: flex;        
+    flex-wrap: wrap;    
+    gap: 40px;            
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+#premios, #ficha {
+    flex: 1;            
+}
+
+#premios h2, 
+#ficha h2 {
+    margin-bottom: 10px;
+}
+dialog {
+    border: none;
+    border-radius: 8px;      
+    padding: 20px;
+    background: #f1f1f1;
+    width: 50%;
+}
+
+
